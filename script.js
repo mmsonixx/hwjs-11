@@ -6,8 +6,11 @@ const bankAccount = {
     deposit(addMoney) {
     alert(`Сума балансу ${this.balance += addMoney}`)
     },
-    withdraw(withdrawMoney) {
-        alert(`Залишок ${ this.balance -= withdrawMoney }`)
+  withdraw(withdrawMoney) { 
+    if (withdrawMoney > this.balance) {
+        alert("Недостатньо коштів");
+      } else {  alert(`Залишок ${(this.balance -= withdrawMoney)}`);}
+       
     },
 };
 
